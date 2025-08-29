@@ -1,0 +1,39 @@
+{
+  "name": "habit-tracker-md",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "^53.0.0",
+    "expo-sqlite": "*",
+    "expo-notifications": "*",
+    "@react-navigation/native": "^6.1.17",
+    "@react-navigation/native-stack": "^6.9.26",
+    "react-native-screens": "*",
+    "react-native-safe-area-context": "*",
+    "luxon": "^3.5.0",
+    "uuid": "^9.0.1",
+    "react": "^19.0.0",
+    "react-native": "0.79.4",
+    "expo-file-system": "*",
+    "expo-sharing": "*",
+    "@supabase/supabase-js": "^2.45.0",
+    "react-native-url-polyfill": "^2.0.0",
+    "react-native-calendars": "^1.1305.0",
+    "firebase": "^10.13.2",
+    "expo-auth-session": "*",
+    "expo-web-browser": "*"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "typescript": "^5.4.0",
+    "babel-preset-expo": "^11.0.0"
+  }
+}
